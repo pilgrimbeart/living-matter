@@ -12,3 +12,17 @@
 6. Opening either switch stopped its partner at 100 µs. Predict the partner stays conducting from excess voltage, instead of starving. Measure state directly and try a fresh threshold map (seed 23), using the nearest two repeating sites if available. A distant pair need not show the effect.
 
 7. Seed 23 reversed the effect. If this pair sits near the low-current edge, holding either closed should still leave its partner open at 50 µs. A reversal on refinement would undermine the interpretation.
+
+8. At higher supply the live partner should spend more time on and sink extra current. At lower supply it should release current. A resistor matched at 3 V cannot do both. Compare the same target under live and matched feeds at 2.94–3.06 V in 5 mV steps. Require at least two closures in each of the last two 100 ms windows of a 500 ms hold. Count both directions separately and also require both targets to pass. If any gain is merely a transient or a poor choice of resistor, longer holds or a better fixed load should remove it.
+
+9. The 2.94 V edge still has both seed 17 cells cycling. Extend the grid on both sides to bracket the ranges. Expect seed 17 to benefit mainly at low supply, seed 23 at high supply given their starting loads. Recheck with 50 µs steps. At opposite ends of each live range try the same set of static loads. Overlap would weaken the case for changing load.
+
+10. For an independent check take the first seed from 100 upward with two repeaters within sqrt(10) pitches at 3 V, using the nearest pair and breaking ties in row order. Predict improved joint coverage, but distant or poorly matched cells could have little benefit. Count all grid points including any losses.
+
+11. A continuously varying, memoryless shunt might do as well as a firing partner. Replace only the partner with conductance that rises linearly from OFF at its lower threshold to ON at its upper threshold, clipped outside. No fitting. Compare the same 49 voltages. Similar coverage would mean ordinary voltage regulation suffices for most of the gain. This is a removal control, not a change to the cells under study.
+
+12. For the film, start at 3 V, step seed 17 down to 2.93 V and seed 23 up to 3.095 V, then return to 3 V. Expect the fixed-load targets to stick off and on respectively, then recover. Look for any lasting loss in the live or memoryless controls.
+
+13. The linear shunt misses both ends of seed 23. Perhaps the slope alone is too shallow. Increase it fourfold about the midpoint, keeping the same limits, on all three sheets. Check the two live endpoints and 3 V, also at 50 µs. If it spans both ends we cannot credit switching for that advantage. Check the slow return in the seed 23 film against an undisturbed variable-load copy.
+
+14. Give the resistor the live partner's measured mean conductance at each test voltage, even though a single resistor could never know it. If this restores the endpoints the remaining gap can be explained by miscalibration. If not, look for a role for timing or fluctuations.
