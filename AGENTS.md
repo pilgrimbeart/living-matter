@@ -1,6 +1,6 @@
 # Working on Living Matter
 
-Read [README](README.md), the [protocol](search/PROTOCOL.md), then the latest results. Keep the 512 registered IDs stable. Never rewrite a prediction after seeing its outcome. Record amendments in a new dated or versioned note before any follow-up.
+Read [README](README.md), the [protocol](search/PROTOCOL.md), then the latest results. Keep all 576 registered IDs stable. Never rewrite a prediction after seeing its outcome. Record amendments in a new dated or versioned note before any follow-up.
 
 ## Three roles in sequence
 

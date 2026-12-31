@@ -10,7 +10,7 @@ Write down an expectation before simulating. Vary how the elements interact, wha
 
 We judge **surprise** and **relevance** separately. An unexpected instability may be useless. A familiar mechanism may keep a group going without teaching us anything new. The interesting cases do both.
 
-[Read the 512 predictions](search/MATRIX.md) · [Models and tests](search/PROTOCOL.md) · [Working instructions](AGENTS.md)
+[Original 512 predictions](search/MATRIX.md) · [64 broadband predictions](search/noise.csv) · [Models and tests](search/PROTOCOL.md) · [Working instructions](AGENTS.md)
 
 ## What would change our minds?
 
