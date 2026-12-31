@@ -1,0 +1,9 @@
+# C2 · enforce the budget while the sheet evolves
+
+The square screen suggested that random adjustment, unlike bypass, can beat within-ring shuffles at matched power. A frozen map evaluated once at an adjusted voltage may be misleading. Before rerunning, predict a real advantage over misplaced changes, and expect bypass to lose its advantage.
+
+Use fresh seeds 201–208 on square and 301–308 on triangular sheets. Repeat the same four phases. Now on **every round** set central voltage to give exactly the source power the uniform unit-conductance disc took at 16, 24, 10 and 16 respectively. The ideal external supply does this. A cell senses only its own field. Compare all eight rules. Include all uniform conductances at the same power. Report the best fixed g across phases and the best per phase. Keep the original scores. Report threshold sensitivity of the functional proxy at 0, 0.1, 0.2 and 0.4 units per area.
+
+For random search, replay the exact realised signed changes each round on a separate sheet, randomly reassigning them only among sites of the same current conductance and one-pitch radial bin. Thus every bin has the same setting histogram at every round, including saturation effects. The control preserves much of the geometry supplied by the experimenter. A gap of five points in the full-run working fraction in at least seven of eight pairs on both grids supports local placement beyond this replay.
+
+Also freeze random maps at each endpoint. Permute settings only among sites with exactly equal squared radius, four draws per map. Compare the same at matched power. Demand five points in at least seven of eight endpoint-averaged pairs on each grid. Recompute the field after each intervention. This tests correlations beyond distance from the supply. It cannot alone establish a macroscopic structure or biological benefit.
