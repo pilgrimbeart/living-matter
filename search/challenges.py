@@ -17,6 +17,9 @@ def thermal(i,condition,seed=17,sub=1):
     u=stimulus(c,seed,n).copy()
     u[800:]=.52
     if condition=='omit-last':u[780:800]=.18
+    if condition=="last-only":u[:780]=.18
+    if condition.startswith("rotate"):
+        u[:800]=np.rot90(u[:800],int(condition[-1]),axes=(1,2)).copy()
     result=np.empty_like(u,dtype=np.float32)
     assert sim(n,a,b,mode,sub,init,u,result)==0
     return result
@@ -28,7 +31,7 @@ def memory():
         out.writerow('id seed sub condition high80 high120 high200 retained new column_sd120'.split())
         for i in [210,238]:
             for seed,sub in [(17,1),(23,1),(71,1),(17,2)]:
-                for cond in ['live','isolated','uniform','larger','cut','erase-one','erase-all']+(['omit-last'] if i==238 else []):
+                for cond in ['live','isolated','uniform','larger','cut','erase-one','erase-all']+(['omit-last','last-only','rotate1','rotate2','rotate3'] if i==238 else []):
                     z=thermal(i,cond,seed,sub)
                     h=z[[799,1199,1999]]>.5
                     out.writerow([i,seed,sub,cond,*h.sum((1,2)),(h[1]&h[2]).sum(),(~h[1]&h[2]).sum(),

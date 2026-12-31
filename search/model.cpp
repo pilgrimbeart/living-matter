@@ -26,13 +26,14 @@ extern "C" int simulate(int n,int a,int b,int mode,int sub,const double* init,
     for(int t=0;t<2000;t++){
         // Post-screen interventions only. Mode 3 cuts exchange, 4 resets one
         // active site, 5 resets all active sites. The thermal store survives.
+        if(mode==6 && t==1200){ mode=0; for(auto &s:p){s.flow=0; if(a==2)s.z=0;} }
         if(t==1200 && mode>=3){
             if(mode==3){
                 mode=0;
                 for(auto &s:p)s.flow=0;
             }else{
                 for(auto &s:p)if(s.x>.5){
-                    s.x=0; s.q=1;
+                    s.x=0; s.q=(b==2 ? 0 : 1);
                     if(mode==4)break;
                 }
             }
