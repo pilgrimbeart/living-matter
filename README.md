@@ -4,13 +4,23 @@
 
 We want to discover mechanisms by which a group maintains itself, recovers from damage and eventually improves through experience. We leave the identity and boundaries of that group open. Give the elements no job, map, clock or reward. Let their behaviour tell us where to look.
 
-## Current study · identical cells under identical challenges
+## Current study · can microscopic differences become useful?
+
+**Under steady surplus, identical binary gates developed different intake patterns and sustained 99.99% of maximum switching.** The exactly uniform control reached 62.5%. Every site saw the same offer. Some accepted energy nearly every step and passed part of it to neighbours. The proportions changed with the lattice. Shuffling showed that a fixed arrangement was largely dispensable. Output during broadband noise was only 30.6%.
+
+[Results and controls](power/SYMMETRY.md) · [Predictions](power/SYMMETRY-PLAN.md) · [Admission movie](power/symmetry.gif) · [Changing supplies](power/symmetry_drives.gif)
+
+![Net exporters in gold and importers in turquoise](power/geometry.gif)
+
+**Open question.** Does this benefit survive when the cells update at different times?
+
+## Earlier study · identical cells under identical challenges
 
 [Uniform challenges, admission tests and results](power/UNIFORM.md) · [On/off movie](power/gate.gif) · [Whole-sheet rule comparisons](power/uniform.gif)
 
 Under steady overload an on/off input gate achieved 62.9% of the switching ceiling in isolation and 96.7% with neighbours. That gain disappeared with near-identical starts. A local limiter reached 100% alone. In the forced-input trial persistent specialisation reduced output.
 
-**Open question.** Can a common changing supply create and sustain useful differences in timing from tiny fluctuations?
+The microscopic differences study above tests this starting-state dependence.
 
 ## Earlier power study · how much switching can a finite supply sustain?
 

@@ -2,6 +2,10 @@
 
 ## Active
 
+[Microscopic differences](power/SYMMETRY.md) produced sustained energy sharing. Does it require simultaneous updates?
+
+## Tested
+
 [Uniform challenges](power/UNIFORM.md) found a benefit that depended on broad initial differences. Can a common changing supply generate that spread from tiny fluctuations?
 
 ## Earlier questions
