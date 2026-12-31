@@ -4,7 +4,15 @@
 
 We want to discover mechanisms by which a group maintains itself, recovers from damage and eventually improves through experience. We leave the identity and boundaries of that group open. Give the elements no job, map, clock or reward. Let their behaviour tell us where to look.
 
-## Current study · rat on the wire
+## Current study · a conducting disc with a central supply and grounded rim
+
+Cells double conductance when local strain is high, halve it when low, and leave it alone in between. Under the same changing power budget, 81.4% of the square sheet stayed in band with enough local power on average, compared with 55.3% for the best uniform setting. Reassigning changes among similar sites at the same distance reduced performance. A smoother externally computed profile could do better.
+
+[Results and controls](disc/README.md) · [Plan](disc/PLAN.md) · [Equal-power movie](disc/balance.gif) · [Random search](disc/matched.gif) · [Fixed voltage](disc/disc.gif)
+
+**Open question.** Can a local rule retain the benefit with a fixed, finite source impedance, without external regulation of total power?
+
+## Previous study · rat on the wire
 
 If a cell switches fewer than 15 times in 16 steps, it randomly nudges one parameter. Otherwise it leaves it alone. We tested seven parameters independently on whole sheets under common power challenges.
 

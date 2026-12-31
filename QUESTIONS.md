@@ -2,6 +2,10 @@
 
 ## Active
 
+[Conducting disc](disc/README.md) · How does the result depend on source impedance, and can cells avoid settling at an acceptable gradient but inadequate local power?
+
+## Previous questions
+
 [Selfish search](power/WIRE.md) continued under unattainable targets. Can local stopping outperform brief exploration and reassigned parameter histories?
 
 ## Parked
