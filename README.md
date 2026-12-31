@@ -11,10 +11,11 @@ In [nca-learn](https://github.com/pilgrimbeart/nca-learn) we gave a creature a b
 3. [Can a live neighbour beat a resistor?](studies/03-supply.md) Yes, across changing DC supplies in all three pairs. A resistor retuned for each voltage also worked at every tested endpoint. The live neighbour supplies the right average load without external adjustment.
 4. [Does the neighbour need to respond?](studies/04-noise.md) Under supply noise, 10 ms averages worked almost as well as exact switching. When one cell drew an extra local load, its live neighbour rarely improved on a replay recorded without the disturbance.
 5. [Where does the activity move?](studies/05-population.md) Four whole-sheet movies show a shifting band of repeat firing, a burst of one-off closures and a silent equilibrium at 6.45 V.
+6. [Can a shadow trigger firing?](studies/06-plate.md) A shared supply plate brings the whole disc into play. Disconnecting a patch at high supply makes it fire using energy from its neighbours. The firing follows a moving shadow.
 
-**Current conclusion** — the firing population changes almost completely as the supply varies. During a sweep, 330 cells took turns and at most 17 fired repeatedly in any 20 ms window. Even with power present, the whole sheet can stop firing.
+**Current conclusion** — lateral power sharing can sustain firing in cells with no direct supply. It also silences many cells that would cycle independently. The moving activity follows an imposed boundary and leaves no obvious persistent trace.
 
-**Next question** — does coupling reduce gaps in collective activity compared with independent sites exposed to the same supply history? [Other questions](QUESTIONS.md)
+**Next question** — can the sheet create its own local drop in power, enough to recruit a fresh patch without moving the shadow for it? [Other questions](QUESTIONS.md)
 
 ## A little electrical universe
 
