@@ -8,7 +8,11 @@ We want to discover mechanisms by which a group maintains itself, recovers from 
 
 [Power experiments and decision rules](power/PLAN.md) · [Working instructions](AGENTS.md)
 
-First establish what a simple local switch can achieve alone. Then change supply, including broadband drive, and test whether inactive material helps neighbours operate in an overpowered region. Account for all power and all sites, including losses at disabled sites.
+**P0–P3 complete.** Inactive loads let a few overpowered neighbours operate but reduced overall switching by 3.7%. When every cell could dissipate surplus locally, linking the cells raised throughput by 8.7% over isolation under uneven supply. The gain fell short of the registered test for collective organisation.
+
+[Results and whole-sheet movies](power/RESULTS.md) · [Shelter test](power/shelter.gif) · [Changing supply](power/supply.gif) · [Local response](power/stripe.gif)
+
+**Open question.** Do particular cells repeatedly absorb the surplus, and does it matter which ones?
 
 ## Queued study · when does it pay to be organised?
 
