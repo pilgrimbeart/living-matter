@@ -4,13 +4,21 @@
 
 We want to discover mechanisms by which a group maintains itself, recovers from damage and eventually improves through experience. We leave the identity and boundaries of that group open. Give the elements no job, map, clock or reward. Let their behaviour tell us where to look.
 
-## Current study · a conducting disc with a central supply and grounded rim
+## Current study · can an idle sheet help changing local loads?
+
+**No substantial additional help from neighbours.** In the square disc, 78.3% of loaded cell-rounds were in the acceptable voltage band with directed adjustment. Allowing only the loaded cells to change their conductance achieved 77.2%. Random wriggling added just 0.1 percentage points over its loaded-only control. Neither rule passed the collective test on either lattice.
+
+The directed sheet stopped adjusting between calls but kept drawing nearly as much power. Close this line. A future study needs a reason why improving the outcome requires other cells to act.
+
+[Results and controls](demand/README.md) · [Predictions](demand/PLAN.md) · [Random adjustment](demand/random.gif) · [Directed adjustment](demand/service.gif) · [Settling between requests](demand/settling.gif)
+
+## Earlier study · a conducting disc with a central supply and grounded rim
 
 Cells double conductance when local strain is high, halve it when low, and leave it alone in between. Under the same changing power budget, 81.4% of the square sheet stayed in band with enough local power on average, compared with 55.3% for the best uniform setting. Reassigning changes among similar sites at the same distance reduced performance. A smoother externally computed profile could do better.
 
 [Results and controls](disc/README.md) · [Plan](disc/PLAN.md) · [Equal-power movie](disc/balance.gif) · [Random search](disc/matched.gif) · [Fixed voltage](disc/disc.gif)
 
-**Open question.** Can a local rule retain the benefit with a fixed, finite source impedance, without external regulation of total power?
+The load study above uses a fixed source with finite internal resistance.
 
 ## Previous study · rat on the wire
 

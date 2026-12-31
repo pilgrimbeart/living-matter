@@ -1,6 +1,10 @@
 # Open questions
 
-## Active
+## Decision after [intermittent loads](demand/README.md)
+
+Stop this line. Letting non-requesting sites adapt added little to what a loaded site could achieve by itself. Retain the loaded-only control in any future demand study. A low rate of parameter changes does not establish a low standby power draw.
+
+## Tested
 
 [Conducting disc](disc/README.md) · How does the result depend on source impedance, and can cells avoid settling at an acceptable gradient but inadequate local power?
 
