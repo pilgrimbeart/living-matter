@@ -4,7 +4,17 @@
 
 We want to discover mechanisms by which a group maintains itself, recovers from damage and eventually improves through experience. We leave the identity and boundaries of that group open. Give the elements no job, map, clock or reward. Let their behaviour tell us where to look.
 
-## Current study · can microscopic differences become useful?
+## Current study · rat on the wire
+
+If a cell switches fewer than 15 times in 16 steps, it randomly nudges one parameter. Otherwise it leaves it alone. We tested seven parameters independently on whole sheets under common power challenges.
+
+**Intake thresholds gave the highest output. Rest duration gave the largest improvement over blind changes.** Almost all the latter benefit survived giving each cell someone else's entire history of settings. Brief exploration followed by zero rest worked better than continuous searching.
+
+[Results and controls](power/WIRE.md) · [Registered plan](power/WIRE-PLAN.md) · [Rest duration](power/wire_refractory.gif) · [Intake](power/wire_admission.gif) · [Resistance](power/wire_resistance.gif)
+
+**Open question.** Can a local rule stop fruitless exploration without a centrally imposed stopping time?
+
+## Previous study · can microscopic differences become useful?
 
 **Under steady surplus, identical binary gates developed different intake patterns and sustained 99.99% of maximum switching.** The exactly uniform control reached 62.5%. Every site saw the same offer. Some accepted energy nearly every step and passed part of it to neighbours. The proportions changed with the lattice. Shuffling showed that a fixed arrangement was largely dispensable. Output during broadband noise was only 30.6%.
 

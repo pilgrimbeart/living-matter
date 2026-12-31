@@ -2,6 +2,10 @@
 
 ## Active
 
+[Selfish search](power/WIRE.md) continued under unattainable targets. Can local stopping outperform brief exploration and reassigned parameter histories?
+
+## Parked
+
 [Microscopic differences](power/SYMMETRY.md) produced sustained energy sharing. Does it require simultaneous updates?
 
 ## Tested
