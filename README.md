@@ -4,6 +4,13 @@
 
 In [nca-learn](https://github.com/pilgrimbeart/nca-learn) we gave a creature a body and asked whether it could grow a brain and learn. Here we take a step back. Can the creature itself emerge?
 
+## Results so far
+
+1. [Where does the firing go?](studies/01-disc.md) The lone cell cycles, but the disc settles into steady conduction near the source. Narrowing the hysteresis gap produces a handful of repeaters near radius seven.
+2. [Can two cells keep each other firing?](studies/02-pair.md) Holding either switch open silenced its partner in one pair. Holding either closed did so in another. A fixed resistor matched to the usual load supported firing in both pairs.
+
+**Next question** — as the supply varies, can a live partner keep a cell firing over a wider range than that resistor can? [Other questions](QUESTIONS.md)
+
 ## A little electrical universe
 
 Start with a circular sheet of identical cells, powered at the centre and grounded at the rim. Each cell has a capacitor and a switch that closes at one voltage and reopens at a lower one. Neighbouring cells share power through resistive links. The same connections carry information.
