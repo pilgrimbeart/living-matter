@@ -1,0 +1,5 @@
+# C3 · does the best rule need fine structure?
+
+Balance gave the highest whole-sheet scores under continuous budget control. Repeat the C2 exact-radius and matched-change controls on Balance (same seeds, verify identical live results). Predict smaller differences than for random search because a radial trend can explain much of the response.
+
+Additional diagnostics for Balance and Random at the 32 phase endpoints per grid. Group cells equivalent by rotation and reflection of the lattice about the centre. Permute only within these symmetry classes, four draws each. This also preserves distance to ground, orientation relative to grid axes up to exact symmetry, and local contact geometry. Test the same five-point, seven-seed criterion as C2. Separately replace each one-pitch ring by the geometric mean of its conductances, then by the nearest allowed level. Solve both at identical total power. These are imposed reference profiles only. They are not candidates and do not establish an optimum. Compare band occupancy and active occupancy. A shuffle loss by itself does not prove a pattern is better than a smooth design.
