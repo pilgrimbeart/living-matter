@@ -16,3 +16,7 @@ The original 576 rows and nine confirmation runs are fixed. These follow-ups are
 ## The outline in 238
 
 The surviving eight cells are exactly the outer sites of the last filled 13-cell spot. A lone final pulse sufficed. Predict a local crowding effect: ideal edges should survive more often than interiors, and corners should fare best. Test a point, radius 2/3/4 discs, a filled 7 × 7 square and a bar of width three. Compare the four-neighbour geometric boundary with survivors, and all patterns with isolation. Verify whether applying the same brief probe (0.72 for one unit at 150) over the whole sheet has different effects on previously dark sites near and far from survivors compared with an unwritten twin. A visible trace without any effect on a subsequent response is weaker evidence for functional memory. This probe is external and there is no reward.
+
+## Independent check of the shape result
+
+The thin bar left 14 sites at the original step but 24 at half step. Reimplement case 238 separately using fourth-order Runge–Kutta. Predict the discs and square survive and the bar is close to a transition. Use 0.1 and 0.05, and compare time 200 with time 600 to detect slow decay. Test whether a small change of the common post-write drive from 0.52 to 0.50 or 0.54 removes the effect. Do not select only the successful shapes.
