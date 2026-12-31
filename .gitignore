@@ -3,3 +3,4 @@ step.so
 search/model.so
 search/circuit.so
 search/rimlib.so
+power/dynamics_d.so
