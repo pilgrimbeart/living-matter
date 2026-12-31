@@ -8,8 +8,8 @@ sys.path.insert(0,str(root.parent))
 from sheet import free,contact
 
 integers=np.ctypeslib.ndpointer(np.int32,flags='C_CONTIGUOUS')
-voltage=ct.CDLL(str(root/'voltage.so')).voltage
-voltage.argtypes=[arr,arr,integers,ct.c_int,integers,arr,arr]
+voltage=ct.CDLL(str(root/'circuit.so')).voltage
+voltage.argtypes=[arr,arr,integers,ct.c_int,ct.c_int,integers,arr,arr]
 voltage.restype=None
 kind=np.ascontiguousarray(free+2*contact,dtype=np.int32)
 high=np.random.default_rng(17).uniform(.99,1.01,free.shape)
@@ -21,11 +21,11 @@ def drives(seed):
     return {'dc':np.full(10000,3.),'broad':broad,'narrow':narrow,'rectified':abs(broad)}
 
 
-def test(drive,sub):
+def test(drive,sub,linked=1):
     hits=np.zeros((100,101,101),np.int32)
     ledger=np.zeros(6)
     peak=np.zeros(100)
-    voltage(drive,high,kind,sub,hits,ledger,peak)
+    voltage(drive,high,kind,sub,linked,hits,ledger,peak)
     pin,feed,links,switches,err,stored=ledger
     assert abs(pin-feed-links-switches+err-stored)<1e-8
     return hits,ledger,peak

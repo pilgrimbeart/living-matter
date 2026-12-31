@@ -4,7 +4,7 @@
 #include <cmath>
 using namespace std;
 extern "C" void voltage(const double* drive,const double* threshold,const int* kind,
-                         int sub, int* hits, double* ledger, double* peak){
+                         int sub, int linked, int* hits, double* ledger, double* peak){
     const int N=10201;
     double dt=.0001/sub;
     vector<double> v(N),next(N);
@@ -14,7 +14,7 @@ extern "C" void voltage(const double* drive,const double* threshold,const int* k
         for(int i=101;i<N-101;i++) if(kind[i]==1){
             double x=v[i],g=on[i]?50e-6:1e-7;
             double out=0;
-            for(int j:{i-101,i+101,i-1,i+1}) if(kind[j]!=2)out+=(x-v[j])*.001;
+            if(linked)for(int j:{i-101,i+101,i-1,i+1}) if(kind[j]!=2)out+=(x-v[j])*.001;
             double in=(vs-x)*1e-5;
             double dv=dt/1.e-6*(in-out-g*x);
             next[i]=x+dv;
