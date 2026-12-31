@@ -2,6 +2,8 @@
 
 ## Active
 
+[Power study](power/PLAN.md) comes first. Can inactive material increase total useful switching despite its cost? Can local overload responses do the same without assigned roles?
+
 [Round 3](search/SURVIVAL.md) asks whether survival depends on a spatial arrangement the cells created themselves. Start with the accounting checks. The questions below are parked.
 
 ## After [round 2](search/RIM.md)

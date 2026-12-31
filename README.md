@@ -4,7 +4,13 @@
 
 We want to discover mechanisms by which a group maintains itself, recovers from damage and eventually improves through experience. We leave the identity and boundaries of that group open. Give the elements no job, map, clock or reward. Let their behaviour tell us where to look.
 
-## Current study · when does it pay to be organised?
+## Current study · how much switching can a finite supply sustain?
+
+[Power experiments and decision rules](power/PLAN.md) · [Working instructions](AGENTS.md)
+
+First establish what a simple local switch can achieve alone. Then change supply, including broadband drive, and test whether inactive material helps neighbours operate in an overpowered region. Account for all power and all sites, including losses at disabled sites.
+
+## Queued study · when does it pay to be organised?
 
 [Round 3 experiment sequence and decision rules](search/SURVIVAL.md) · [Working instructions](AGENTS.md)
 

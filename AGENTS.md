@@ -1,6 +1,6 @@
 # Working on Living Matter
 
-Read [README](README.md), the [current protocol](search/SURVIVAL.md), then the latest results. Start round 3 at S0. The earlier studies are historical controls. Keep all 576 registered IDs stable. Never rewrite a prediction after seeing its outcome. Record amendments in a new dated or versioned note before any follow-up.
+Read [README](README.md), the [current power protocol](power/PLAN.md), then the latest results. The power study precedes [S0](search/SURVIVAL.md). Judge throughput against the power budget and against isolation. Keep the survival criteria below for survival claims. Imposed hot regions and inactive sites test mechanisms only. The earlier studies are historical controls. Keep all 576 registered IDs stable. Never rewrite a prediction after seeing its outcome. Record amendments in a new dated or versioned note before any follow-up.
 
 ## Decision rule
 
