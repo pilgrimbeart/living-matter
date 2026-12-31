@@ -12,6 +12,18 @@ We judge **surprise** and **relevance** separately. An unexpected instability ma
 
 [Original 512 predictions](search/MATRIX.md) · [64 broadband predictions](search/noise.csv) · [Models and tests](search/PROTOCOL.md) · [Working instructions](AGENTS.md)
 
+## Round 1 · 576 of 576 complete
+
+**A filled square can leave a hollow square.** In case 238, cells inhibit each other indirectly through a diffusing heat-like variable. After a short pulse, the interior switched off while the rim stayed active under uniform power. Break the coupling and the rim disappears. Erase a piece and it stays missing.
+
+![Four full sheets after different filled pulses, including a step-sensitive bar](search/outline.gif)
+
+Three cases crossed the surprise threshold. Two repeated. None showed a strong gain in maintaining activity through a local power cut. The noise-only electrical test produced zero switch closures across four runs.
+
+[Results and challenges](search/RESULTS.md) · [Broadband power and voltage](search/NOISE.md) · [All 576 sheets in motion](search/ATLAS.md) · [Reproduce the experiments](search/REPRODUCE.md)
+
+**Next question.** Can the shape of the trace help the sheet withstand a later disturbance? Compare an intact outline, the same number of scattered active sites and an unwritten sheet. Count the response of the material away from the written sites.
+
 ## What would change our minds?
 
 - Initially equivalent regions adopt different, persistent roles that help one another.

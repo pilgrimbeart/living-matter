@@ -1,5 +1,13 @@
 # Open questions
 
+## After [round 1](search/RESULTS.md)
+
+- Does an intact outline protect or sensitise a region during a second disturbance relative to equal numbers of scattered sites? Match the heat budget and measure the interior separately.
+- Is the outline robust to oblique edges, changed lattice connectivity, parameter disorder and asynchronous updates?
+- Can a physical heat budget support the same mechanism?
+
+## Parked electrical questions
+
 - Does the reciprocal effect survive rotation relative to the lattice, or moving the source a fraction of a pitch?
 - Can a local disturbance recruit a replacement at a different radius? [Study 4](studies/04-noise.md) measured the original target only. Compare the number of active sites and gaps in collective activity with matched independent-site controls.
 - If resistive coupling cannot achieve that, can inductive energy storage help? Account for magnetic energy and winding resistance.
