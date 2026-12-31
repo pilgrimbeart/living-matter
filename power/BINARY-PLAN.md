@@ -1,0 +1,5 @@
+# B · Does binary admission need a stable neighbourhood?
+
+The binary rule improved from 0.629 in isolation to 0.967 when linked at 1.35. This secondary test cannot rescue the G comparison against the better isolated limiter. Predict that ordinary pooling smooths local deficits. If repeated mixing matches local coupling, stable neighbours are unnecessary. If mixing loses at least 0.05 switches per step in 10 of 12 seeds and on average, local correlations merit study.
+
+Use steady 1.35, G times and controls. Compare isolated, linked, translated after 240, permuted once after 240 and permuted before every subsequent step using the U seeds. Check 32 wide and 64 wide and tiny as in the U follow-up. Measure the roles statistic for unshuffled arms with refusal replacing dissipation. Count the fraction of cells that change gate decision from one step to the next. Test a flat start (0.5) as a symmetry control. Report if the gain needs finite initial phase spread. No intervention in the live population.
