@@ -1,6 +1,12 @@
 # Working on Living Matter
 
-Read [README](README.md), the [protocol](search/PROTOCOL.md), then the latest results. Keep all 576 registered IDs stable. Never rewrite a prediction after seeing its outcome. Record amendments in a new dated or versioned note before any follow-up.
+Read [README](README.md), the [current protocol](search/SURVIVAL.md), then the latest results. Start round 3 at S0. The earlier studies are historical controls. Keep all 576 registered IDs stable. Never rewrite a prediction after seeing its outcome. Record amendments in a new dated or versioned note before any follow-up.
+
+## Decision rule
+
+Before running a candidate, identify the beneficiaries, what they must keep doing to persist, the matched independent and passive controls, and a way to disrupt organisation without removing resources. No imposed geometry or assigned roles in discovery. Score the entire initial population. Check for organisation before the first death. Treat visually striking behaviour, activity suppression, cycling, memory and synchrony as observations only. A survival benefit must also depend on spontaneous organisation.
+
+Apply the registered gates in order. Never promote a failed case by switching metrics, selecting a subregion or tuning a parameter after inspection. If no candidate remains, report the failure and stop that line. A new hypothesis needs a new recorded test. Park the old trace-discrimination ideas until there is an intrinsic benefit to test.
 
 ## Three roles in sequence
 

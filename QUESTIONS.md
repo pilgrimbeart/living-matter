@@ -1,5 +1,9 @@
 # Open questions
 
+## Active
+
+[Round 3](search/SURVIVAL.md) asks whether survival depends on a spatial arrangement the cells created themselves. Start with the accounting checks. The questions below are parked.
+
 ## After [round 2](search/RIM.md)
 
 - Can the trace suppress only a repeated input while preserving a response to an equally strong new input? Compare equal overlap and matched local heat.
