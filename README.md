@@ -9,8 +9,11 @@ In [nca-learn](https://github.com/pilgrimbeart/nca-learn) we gave a creature a b
 1. [Where does the firing go?](studies/01-disc.md) The lone cell cycles, but the disc settles into steady conduction near the source. Narrowing the hysteresis gap produces a handful of repeaters near radius seven.
 2. [Can two cells keep each other firing?](studies/02-pair.md) Holding either switch open silenced its partner in one pair. Holding either closed did so in another. A fixed resistor matched to the usual load supported firing in both pairs.
 3. [Can a live neighbour beat a resistor?](studies/03-supply.md) Yes, across changing DC supplies in all three pairs. A resistor retuned for each voltage also worked at every tested endpoint. The live neighbour supplies the right average load without external adjustment.
+4. [Does the neighbour need to respond?](studies/04-noise.md) Under supply noise, 10 ms averages worked almost as well as exact switching. When one cell drew an extra local load, its live neighbour rarely improved on a replay recorded without the disturbance.
 
-**Next question** — under a fluctuating supply, does it matter *when* the neighbour draws current? Compare real switching with a replay shifted in time, keeping the average load the same. [Other questions](QUESTIONS.md)
+**Current conclusion** — these pairs regulate their load as the supply varies. We have little evidence that either cell benefits from the other's response to its own local difficulty.
+
+**Next question** — does activity migrate between sites so that the group keeps firing as individual cells drop out? Compare the intact sheet with independent sites driven by the same supply history. [Other questions](QUESTIONS.md)
 
 ## A little electrical universe
 

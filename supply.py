@@ -6,7 +6,7 @@ from sheet import x, free, contact, C
 
 evolve = ct.CDLL(str(Path(__file__).with_name('step.so'))).evolve
 array = np.ctypeslib.ndpointer(np.float64, flags='C_CONTIGUOUS')
-evolve.argtypes = [ct.c_int, ct.c_double, *([array]*4), *([ct.c_int]*3), ct.c_double, array]
+evolve.argtypes = [ct.c_int, ct.c_double, *([array]*4), *([ct.c_int]*3), ct.c_double, array, ct.c_void_p, array, ct.c_int, ct.c_double]
 evolve.restype = None
 inv_c = free.astype(float)/C
 pairs = {17: [(0,-7),(3,-6)], 23: [(-7,-1),(-7,1)], 100: [(3,6),(0,7)]}
@@ -21,15 +21,25 @@ class Trial:
         self.advance(self.initial,3,2000)
         self.duty = self.advance(self.initial,3,100).mean(axis=0)
 
-    def advance(self, sheet, source, ms, fixed=-1, duty=None):
+    def advance(self, sheet, source, ms, fixed=-1, duty=None, tape=None, volts=None, probe=-1, extra_g=0.):
         v,s = sheet
         v[contact] = source
         n = round(ms*1000/self.us)
         log = np.empty((n,2))
+        if volts is None:
+            volts = np.empty_like(log)
+        if volts.shape != log.shape:
+            raise ValueError("two voltage channels required")
+        if tape is not None:
+            tape = np.ascontiguousarray(tape, dtype=float)
+            if fixed not in (0,1) or tape.shape != (n,):
+                raise ValueError("one conductance fraction per step and a target required")
         if fixed>=0 and duty is None:
             duty = self.duty[fixed]
         evolve(n,self.us/1e6,v,s,self.high,inv_c,*self.sites,
-               self.sites[fixed] if fixed>=0 else -1, duty or 0., log)
+               self.sites[fixed] if fixed>=0 else -1, duty or 0., log,
+               None if tape is None else tape.ctypes.data, volts,
+               self.sites[probe] if probe>=0 else -1, extra_g)
         return log
 
     def test(self,mv,ms=500):
