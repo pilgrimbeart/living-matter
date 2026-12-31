@@ -1,0 +1,5 @@
+# Round 2b · local heat or enclosure?
+
+The registered test gave 5 versus 8 versus 25 recruited at 0.72, and a mean difference of 8.89 percentage points between intact and scattered. The three shifted sites are still diagonally adjacent to the rim. Test a genuine opening by shifting those three sites three rows out. Test a corner opening by moving the top left corner and its two adjacent sites diagonally out by three. Compare the same number of removed sites. Predict the side opening affects the interior more than the corner, and a local effect near each gap.
+
+Then remove all active sites just before the pulse by setting x=0, q=1 on the rim while leaving heat and interior unchanged. Alternatively put the intact heat field into a blank sheet with no other trace. Predict both retain substantial suppression at 0.72 (at most 12 of 25 recruited). Replace heat on the intact sheet with the blank field as the converse. Predict at least 20 recruited. Repeat at 0.68–0.76 in 0.005 steps and both step sizes, using the same delayed protocol. This higher resolution is exploratory. Preserve the original score.
