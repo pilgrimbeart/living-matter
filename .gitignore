@@ -2,3 +2,4 @@ __pycache__/
 step.so
 search/model.so
 search/circuit.so
+search/rimlib.so

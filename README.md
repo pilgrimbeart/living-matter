@@ -12,6 +12,14 @@ We judge **surprise** and **relevance** separately. An unexpected instability ma
 
 [Original 512 predictions](search/MATRIX.md) · [64 broadband predictions](search/noise.csv) · [Models and tests](search/PROTOCOL.md) · [Working instructions](AGENTS.md)
 
+## Round 2 · does the outline protect its interior?
+
+At one pulse strength, **5 of 25** interior sites switched on inside an intact rim, compared with **25 of 25** for all 20 scattered controls. Copying just the heat into an unwritten sheet reproduced the five-site response. Stronger pulses erased the rim. Over the full sweep the advantage fell short of the registered threshold.
+
+[Matched comparisons and movies](search/RIM.md) · [Plan](search/RIM-PLAN.md) · [Heat transfer tests](search/RIM-EXTRA.md)
+
+**Next question.** Could a trace suppress a repeat disturbance while still letting the material respond to a different one of equal strength? Test discrimination against simple local heating before inferring any benefit.
+
 ## Round 1 · 576 of 576 complete
 
 **A filled square can leave a hollow square.** In case 238, cells inhibit each other indirectly through a diffusing heat-like variable. After a short pulse, the interior switched off while the rim stayed active under uniform power. Break the coupling and the rim disappears. Erase a piece and it stays missing.
@@ -21,8 +29,6 @@ We judge **surprise** and **relevance** separately. An unexpected instability ma
 Three cases crossed the surprise threshold. Two repeated. None showed a strong gain in maintaining activity through a local power cut. The noise-only electrical test produced zero switch closures across four runs.
 
 [Results and challenges](search/RESULTS.md) · [Broadband power and voltage](search/NOISE.md) · [All 576 sheets in motion](search/ATLAS.md) · [Reproduce the experiments](search/REPRODUCE.md)
-
-**Next question.** Can the shape of the trace help the sheet withstand a later disturbance? Compare an intact outline, the same number of scattered active sites and an unwritten sheet. Count the response of the material away from the written sites.
 
 ## What would change our minds?
 

@@ -1,8 +1,13 @@
 # Open questions
 
+## After [round 2](search/RIM.md)
+
+- Can the trace suppress only a repeated input while preserving a response to an equally strong new input? Compare equal overlap and matched local heat.
+- Does repeated stimulation preserve, reinforce or erase the trace? Measure both the loss of the rim and recovery of sensitivity after it disappears.
+
 ## After [round 1](search/RESULTS.md)
 
-- Does an intact outline protect or sensitise a region during a second disturbance relative to equal numbers of scattered sites? Match the heat budget and measure the interior separately.
+- [Tested in round 2](search/RIM.md) · Does an intact outline protect or sensitise a region during a second disturbance relative to equal numbers of scattered sites? Match the heat budget and measure the interior separately.
 - Is the outline robust to oblique edges, changed lattice connectivity, parameter disorder and asynchronous updates?
 - Can a physical heat budget support the same mechanism?
 
