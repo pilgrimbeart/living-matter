@@ -2,7 +2,11 @@
 
 ## Active
 
-[Power study](power/PLAN.md) comes first. Can inactive material increase total useful switching despite its cost? Can local overload responses do the same without assigned roles?
+[Uniform challenges](power/UNIFORM.md) found a benefit that depended on broad initial differences. Can a common changing supply generate that spread from tiny fluctuations?
+
+## Earlier questions
+
+[Power study](power/PLAN.md). Can inactive material increase total useful switching despite its cost? Can local overload responses do the same without assigned roles?
 
 [Round 3](search/SURVIVAL.md) asks whether survival depends on a spatial arrangement the cells created themselves. Start with the accounting checks. The questions below are parked.
 

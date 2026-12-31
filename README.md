@@ -4,7 +4,15 @@
 
 We want to discover mechanisms by which a group maintains itself, recovers from damage and eventually improves through experience. We leave the identity and boundaries of that group open. Give the elements no job, map, clock or reward. Let their behaviour tell us where to look.
 
-## Current study · how much switching can a finite supply sustain?
+## Current study · identical cells under identical challenges
+
+[Uniform challenges, admission tests and results](power/UNIFORM.md) · [On/off movie](power/gate.gif) · [Whole-sheet rule comparisons](power/uniform.gif)
+
+Under steady overload an on/off input gate achieved 62.9% of the switching ceiling in isolation and 96.7% with neighbours. That gain disappeared with near-identical starts. A local limiter reached 100% alone. In the forced-input trial persistent specialisation reduced output.
+
+**Open question.** Can a common changing supply create and sustain useful differences in timing from tiny fluctuations?
+
+## Earlier power study · how much switching can a finite supply sustain?
 
 [Power experiments and decision rules](power/PLAN.md) · [Working instructions](AGENTS.md)
 
@@ -12,7 +20,7 @@ We want to discover mechanisms by which a group maintains itself, recovers from 
 
 [Results and whole-sheet movies](power/RESULTS.md) · [Shelter test](power/shelter.gif) · [Changing supply](power/supply.gif) · [Local response](power/stripe.gif)
 
-**Open question.** Do particular cells repeatedly absorb the surplus, and does it matter which ones?
+The uniform study above tests whether particular cells repeatedly absorb the surplus.
 
 ## Queued study · when does it pay to be organised?
 
